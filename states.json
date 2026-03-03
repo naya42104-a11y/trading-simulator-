@@ -1,0 +1,412 @@
+{
+  "user_0gj48rgv": {
+    "cash": 10028.86469449693,
+    "simSec": 1474,
+    "savedAt": 1772539933376,
+    "positions": [],
+    "tradeMarkers": [
+      {
+        "time": 1767613080,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1681.91"
+      },
+      {
+        "time": 1767613080,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.05"
+      },
+      {
+        "time": 1767613080,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.05"
+      },
+      {
+        "time": 1767613080,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.13"
+      },
+      {
+        "time": 1767613080,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.02"
+      },
+      {
+        "time": 1767613080,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.02"
+      },
+      {
+        "time": 1767613200,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1680.00"
+      },
+      {
+        "time": 1767613200,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1680.00"
+      },
+      {
+        "time": 1767613200,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1680.00"
+      },
+      {
+        "time": 1767613200,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1680.00"
+      },
+      {
+        "time": 1767613200,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1680.00"
+      },
+      {
+        "time": 1767613200,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1680.21"
+      },
+      {
+        "time": 1767613200,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1680.21"
+      },
+      {
+        "time": 1767613200,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1680.00"
+      },
+      {
+        "time": 1767613200,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1680.00"
+      },
+      {
+        "time": 1767613200,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1680.00"
+      }
+    ]
+  },
+  "user_1a7hlnud": {
+    "cash": 9842.386289495062,
+    "simSec": 276,
+    "savedAt": 1772490151545,
+    "positions": [],
+    "tradeMarkers": [
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.94"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.94"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.89"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.72"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.85"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.33"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.33"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.44"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.44"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.51"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.31"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.31"
+      },
+      {
+        "time": 1767612840,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1681.88"
+      },
+      {
+        "time": 1767612840,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1681.88"
+      }
+    ]
+  },
+  "user_neji31av": {
+    "cash": 10000,
+    "simSec": 599,
+    "savedAt": 1772490144843,
+    "positions": [],
+    "tradeMarkers": []
+  },
+  "user_30hytpzo": {
+    "cash": 9984.573719685806,
+    "simSec": 146,
+    "savedAt": 1772489963042,
+    "positions": [
+      {
+        "type": "short",
+        "entryPrice": 1682.479936526426,
+        "time": 1767612600
+      },
+      {
+        "type": "short",
+        "entryPrice": 1682.5015695954085,
+        "time": 1767612600
+      },
+      {
+        "type": "short",
+        "entryPrice": 1682.4662375283312,
+        "time": 1767612600
+      },
+      {
+        "type": "short",
+        "entryPrice": 1682.3204878520687,
+        "time": 1767612600
+      }
+    ],
+    "tradeMarkers": [
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.94"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.94"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.89"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.89"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.80"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.82"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.94"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.80"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#e74c3c",
+        "text": "SHORT @ 1682.48"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#e74c3c",
+        "text": "SHORT @ 1682.50"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#e74c3c",
+        "text": "SHORT @ 1682.47"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#e74c3c",
+        "text": "SHORT @ 1682.32"
+      }
+    ]
+  },
+  "user_tnbwsfuo": {
+    "cash": 10008.75156265197,
+    "simSec": 112,
+    "savedAt": 1772540415875,
+    "positions": [],
+    "tradeMarkers": [
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.94"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#2ecc71",
+        "text": "LONG @ 1682.95"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#e74c3c",
+        "text": "SHORT @ 1682.89"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#e74c3c",
+        "text": "SHORT @ 1682.89"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.72"
+      },
+      {
+        "time": 1767612600,
+        "position": "belowBar",
+        "shape": "arrowUp",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.72"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.85"
+      },
+      {
+        "time": 1767612600,
+        "position": "aboveBar",
+        "shape": "arrowDown",
+        "color": "#3498db",
+        "text": "CLOSE @ 1682.85"
+      }
+    ]
+  }
+}
